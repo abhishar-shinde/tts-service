@@ -1,0 +1,21 @@
+# Tells pip to look for CUDA 12.8 GPU versions (Required for RTX 5000 series)
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# --- Core API & Microservice ---
+fastapi==0.110.0
+uvicorn==0.27.1
+pydantic==2.6.3
+pydantic-settings
+
+# --- Machine Learning Framework ---
+# Must use >= 2.7.0 for Blackwell (RTX 5000 / sm_120) support
+torch>=2.7.0
+torchaudio>=2.7.0
+torchvision>=0.22.0
+
+# --- Qwen3-TTS & Audio Processing ---
+qwen-tts>=0.1.1
+transformers>=4.57.3  
+accelerate>=0.28.0
+soundfile>=0.12.1
+numpy>=1.23.0,<2.0.0

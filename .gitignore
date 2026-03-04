@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+outputs/
+*.pt
+*.ckpt
+.env
+dist/
+build/
